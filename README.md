@@ -190,8 +190,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Suraj Khodade**
 - GitHub: [@SurajKhodade15](https://github.com/SurajKhodade15)
-- LinkedIn: [Suraj Khodade](https://linkedin.com/in/suraj-khodade)
-- Email: surajkhodade15@gmail.com
+- LinkedIn: [Suraj Khodade](https://linkedin.com/in/surajkhodade)
+- Email: suraj.khodade7@gmail.com
 
 ## ⭐ Show Your Support
 
